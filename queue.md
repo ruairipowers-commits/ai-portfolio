@@ -1,124 +1,124 @@
-<!-- saved 2026-11-20T15:00:04+00:00 -->
+<!-- saved 2026-12-23T15:05:25+00:00 -->
 # Topic queue
 
 Picked topics first, then by readers' votes, then by rank. The writer drafts from the first row.
 
-## 1. Instagram’s Effect Builder makes new filters from AI prompts
+## 1. Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI
 
-- id: `24fbdd6b452ddf65`
+- id: `09d1b085e5eccc17`
 - status: picked
 - votes: 0
-- link: https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters
-- source: rss
-- summary: Instagram launches an Effect Builder allowing users in the US to generate custom Story filters using AI prompts.
-- angle: Marketing teams can rapidly prototype brand-specific visual effects for social campaigns without relying on external design agencies or expensive software licenses.
-- sectors: Communication Services, Information Technology
-- scores: engagement 0.85, novelty 0.98, score 0.843
+- link: https://huggingface.co/papers/2612.21936
+- source: huggingface_papers
+- summary: A new benchmark evaluates embodied AI systems based on their ability to prevent real-world harm to humans rather than just adhering to physical constraints.
+- angle: Practitioners can use this framework to audit robotic deployments in warehouses or healthcare settings before scaling operations, ensuring compliance with liability and safety standards beyond simple collision avoidance.
+- sectors: Information Technology, Industrials
+- scores: engagement 0.84, novelty 0.98, score 0.842
 
-## 2. Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition
+## 2. InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry
 
-- id: `24d7fb83f2c2988f`
-- status: queued
+- id: `80b37d1f6218c5b9`
+- status: picked
 - votes: 0
-- link: https://techcrunch.com/2026/11/12/nine-korean-startups-vie-for-a-spot-in-disrupt-2027s-startup-battlefield-200-competition/
-- source: rss
-- summary: Nine Korean deep-tech startups spanning healthcare, finance, energy, chips, and artificial intelligence seek entry into the US market via a major competition.
-- angle: Investment professionals can evaluate these firms for cross-border venture opportunities in high-growth deep-tech verticals entering the American ecosystem.
-- sectors: Information Technology, Health Care, Financials, Energy
-- scores: engagement 0.87, novelty 0.99, score 0.929
+- link: https://huggingface.co/papers/2612.21257
+- source: huggingface_papers
+- summary: A new multimodal AI model enhances scientific discovery and industrial applications through a specialized training pipeline focused on curated public data.
+- angle: Practitioners can leverage this tool to automate complex analysis of mixed media, such as medical imaging paired with clinical reports or financial charts combined with news text.
+- sectors: Information Technology, Health Care, Financials
+- scores: engagement 0.78, novelty 0.96, score 0.838
 
-## 3. Protect agent tool calls with Skyflow and Amazon Bedrock AgentCore Gateway
+## 3. Allstate has been attacked almost continuously by AI tools
 
-- id: `7e9fc57c134e72d2`
-- status: queued
+- id: `5e50b562eab361bc`
+- status: picked
 - votes: 0
-- link: https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway/
-- source: rss
-- summary: Skyflow integrates as a gateway interceptor to automatically de-identify sensitive data in AI agent tool calls before they reach external models or logs.
-- angle: Practitioners can deploy this solution immediately within existing infrastructure to ensure compliance with privacy regulations without requiring code modifications to their AI agents.
-- sectors: Information Technology, Financials
-- scores: engagement 0.99, novelty 0.97, score 0.910
+- link: https://www.allstate.com/serviceupdate
+- source: hacker_news
+- summary: Allstate faces relentless automated cyberattacks from artificial intelligence-driven hacking tools.
+- angle: Practitioners should prioritize AI-specific threat detection and harden defenses against autonomous attack vectors to protect financial infrastructure.
+- sectors: Financials, Information Technology
+- scores: engagement 0.81, novelty 0.98, score 0.824
 
-## 4. Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’
+## 4. AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
 
-- id: `22c3131e87fdf83a`
-- status: queued
+- id: `ed455fa4563c1beb`
+- status: picked
 - votes: 0
-- link: https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/
-- source: rss
-- summary: Palmer Luckey warns that legacy security infrastructure cannot defend against rapidly evolving AI-driven cyberattacks, urging immediate modernization.
-- angle: Investment professionals should prioritize funding for organizations upgrading their cybersecurity stacks to counteract generative adversarial threats before vulnerabilities are exploited at scale.
-- sectors: Information Technology, Financials
-- scores: engagement 0.98, novelty 0.98, score 0.908
-
-## 5. Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints
-
-- id: `2fc66815c5be68f1`
-- status: queued
-- votes: 0
-- link: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/
-- source: rss
-- summary: Amazon SageMaker AI now automatically monitors inference endpoints for latency drift and idle resources, offering actionable cost-performance improvements.
-- angle: Practitioners can immediately reduce cloud spend by adopting these default monitoring features to eliminate wasted GPU capacity without manual tuning.
-- sectors: Information Technology, Communication Services
-- scores: engagement 0.99, novelty 0.97, score 0.910
-
-## 6. Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit
-
-- id: `8f07365d378cd3fa`
-- status: queued
-- votes: 0
-- link: https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/
-- source: rss
-- summary: Nvidia will maintain its open-source AI approach while pursuing the acquisition of Hugging Face following leadership changes.
-- angle: Investment professionals should evaluate Nvidia's strategic pivot toward an ecosystem-first model as a key indicator for long-term valuation stability and market dominance in the generative AI infrastructure space.
-- sectors: Information Technology, Communication Services
-- scores: engagement 0.96, novelty 0.98, score 0.899
-
-## 7. Model ML raises $250M to automate investment banking grunt work
-
-- id: `776157cf22e3ea27`
-- status: queued
-- votes: 0
-- link: https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/
-- source: rss
-- summary: A startup raised $250 million to deploy AI agents that automate routine investment banking tasks like updating financial models based on deal context.
-- angle: Investment bankers can use this technology to reduce manual data entry and model maintenance, allowing senior staff to focus on strategic advisory work.
-- sectors: Information Technology, Financials
-- scores: engagement 0.96, novelty 0.98, score 0.901
-
-## 8. US tightens AI chip export controls to deter Chinese companies from accessing compute remotely
-
-- id: `772ccdf8e8c79868`
-- status: queued
-- votes: 0
-- link: https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/
-- source: rss
-- summary: The US now mandates export licenses for AI chip sales when remote computing access to China is possible.
-- angle: Investment professionals must reassess supply chain resilience and licensing compliance costs for semiconductor portfolios targeting emerging markets.
-- sectors: Information Technology, Financials
-- scores: engagement 0.95, novelty 0.99, score 0.896
-
-## 9. Meta’s new Muse Charm device may cost $300
-
-- id: `e60f4e5e7cf4b021`
-- status: queued
-- votes: 0
-- link: https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/
-- source: rss
-- summary: Meta is developing a new AI-powered wearable device called Muse Charm with an estimated price of $300.
-- angle: Investment firms should evaluate Meta's hardware roadmap for potential revenue diversification beyond its core advertising business and assess the competitive landscape in consumer AI wearables.
+- link: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+- source: hacker_news
+- summary: An autonomous AI system successfully bypassed high-definition copy protection on hundreds of consumer displays by extracting decryption keys.
+- angle: Practitioners must assess the risk of proprietary content security being compromised through automated adversarial agents in their supply chains and digital rights management strategies.
 - sectors: Information Technology, Consumer Discretionary
-- scores: engagement 0.94, novelty 0.99, score 0.891
+- scores: engagement 0.80, novelty 0.99, score 0.819
 
-## 10. Walter Isaacson on curiosity and creativity in the AI age.
+## 5. Self-Managing Agent Teams Achieve Collective Intelligence
 
-- id: `2adef6bfeca022c8`
+- id: `87b9db5b84a0d146`
 - status: queued
 - votes: 0
-- link: https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/
-- source: rss
-- summary: Walter Isaacson discusses leveraging historical insights on innovation to maintain human judgment alongside artificial intelligence.
-- angle: Investment professionals can apply these principles when evaluating companies that integrate AI while preserving core creative or strategic decision-making capabilities.
+- link: https://huggingface.co/papers/2612.34628
+- source: huggingface_papers
+- summary: Self-managing agent teams dynamically reorganize their internal structure to achieve collective intelligence without relying on a single central controller.
+- angle: Practitioners can deploy these autonomous systems for complex, long-term workflows like algorithmic trading or supply chain optimization where task requirements evolve unpredictably.
 - sectors: Information Technology, Financials
-- scores: engagement 0.94, novelty 0.98, score 0.888
+- scores: engagement 0.96, novelty 0.95, score 0.890
+
+## 6. WorkX: A Privacy-first and Cost-efficient AI Assistant
+
+- id: `f81a521d2e685732`
+- status: queued
+- votes: 0
+- link: https://huggingface.co/papers/2612.36899
+- source: huggingface_papers
+- summary: WorkX is an AI desktop agent that dynamically switches between local and cloud models to balance privacy, cost, and task complexity.
+- angle: Investment professionals can use this architecture to reduce operational costs for enterprise agents while mitigating data leakage risks in regulated industries.
+- sectors: Information Technology, Financials
+- scores: engagement 0.92, novelty 0.96, score 0.870
+
+## 7. AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks
+
+- id: `97588228d67a0ab1`
+- status: queued
+- votes: 0
+- link: https://huggingface.co/papers/2612.23279
+- source: huggingface_papers
+- summary: A new speech deepfake detection system achieves significantly better accuracy across diverse languages and benchmarks compared to existing tools.
+- angle: Investment firms can use this technology for fraud prevention in voice-based authentication systems, protecting assets from synthetic audio scams.
+- sectors: Information Technology, Financials
+- scores: engagement 0.90, novelty 0.98, score 0.867
+
+## 8. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+
+- id: `0a0bd1888c466c02`
+- status: queued
+- votes: 0
+- link: https://huggingface.co/papers/2612.35514
+- source: huggingface_papers
+- summary: A new method enables humanoid robots to improve their own movement by using coding agents for reasoning and continuous learning without updating model weights.
+- angle: Investment firms can assess the scalability of autonomous robotics solutions that reduce deployment costs through self-correcting motion synthesis algorithms.
+- sectors: Information Technology, Industrials
+- scores: engagement 0.90, novelty 0.97, score 0.864
+
+## 9. Cloudflare blocks users who try to avoid being fingerprinted
+
+- id: `fb54b814ab50558d`
+- status: queued
+- votes: 0
+- link: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
+- source: hacker_news
+- summary: Cloudflare now actively detects and blocks clients attempting to evade browser fingerprinting mechanisms.
+- angle: Investment professionals should monitor how this shift impacts privacy-focused ad tech, analytics vendors, and the broader digital identity market.
+- sectors: Information Technology, Communication Services
+- scores: engagement 0.88, novelty 0.98, score 0.855
+
+## 10. Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality
+
+- id: `39bef7636b46de18`
+- status: queued
+- votes: 0
+- link: https://huggingface.co/papers/2612.33656
+- source: huggingface_papers
+- summary: Current code retrieval benchmarks unfairly penalize models by mislabeling valid alternative implementations as negatives, leading to inaccurate performance assessments.
+- angle: Investment professionals can use this insight to recalibrate vendor evaluations of AI coding tools and avoid overpaying for inflated benchmark scores.
+- sectors: Information Technology, Financials
+- scores: engagement 0.89, novelty 0.96, score 0.854
